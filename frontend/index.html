@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI PDF Summarizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>📄 AI PDF Summarizer</h1>
+      <p class="subtitle">Upload a PDF and get an instant AI-generated summary</p>
+    </header>
+
+    <main>
+      <div id="drop-zone" class="drop-zone">
+        <p id="drop-text">Drag & drop a PDF here, or click to choose a file</p>
+        <input type="file" id="file-input" accept="application/pdf" hidden />
+      </div>
+
+      <div id="file-info" class="file-info hidden">
+        <span id="file-name"></span>
+        <button id="summarize-btn">Summarize</button>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Reading and summarizing your PDF...</p>
+      </div>
+
+      <div id="error" class="error hidden"></div>
+
+      <section id="result" class="result hidden">
+        <h2>Summary</h2>
+        <div id="summary-text"></div>
+        <p class="meta" id="meta-text"></p>
+      </section>
+    </main>
+
+    <footer>
+      <p>Built with FastAPI + Claude API</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
